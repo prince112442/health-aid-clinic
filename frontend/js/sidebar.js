@@ -18,7 +18,11 @@ function renderSidebar(activePage) {
     <div class="sidebar-section">
       <div class="sidebar-section-label">Patients</div>
       <nav class="sidebar-nav">
+<<<<<<< HEAD
         <a href="/pages/patients.html" data-page="patients"><span class="icon"><i class="fa-solid fa-hospital-user"></i></span> Patient Records</a>
+=======
+        <a href="/pages/patients.html" data-page="patients"><span class="icon"><i class="fa-solid fa-user-doctor"></i></span> Patient Records</a>
+>>>>>>> 8ec813cb053976d39efdc1c18428d09cdfb19979
         <a href="/pages/appointments.html" data-page="appointments"><span class="icon"><i class="fa-solid fa-calendar-days"></i></span> Appointments</a>
       </nav>
     </div>
